@@ -33,7 +33,7 @@ model_monitoring_drift_detection/
 ├── main.py                     # CLI end-to-end monitoring pipeline
 ├── requirements.txt            # Project dependencies
 └── README.md
-<<<<<<< HEAD
+
 ## Dashboard Screenshots
 
 ### 1. Performance Metrics & Drift Alert Status
@@ -44,7 +44,6 @@ model_monitoring_drift_detection/
 
 ### 3. Evidently Data Drift Report
 ![Evidently Drift Report](assets/img3.jpg)
-=======
 
 
 
