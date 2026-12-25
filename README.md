@@ -2,6 +2,7 @@
 # Customer Churn Model Monitoring & Data Drift Detection
 
 **[Live Demo: Customer Churn Monitoring Dashboard](https://modeldriftdetect.streamlit.app/)**)
+
 An end-to-end MLOps monitoring pipeline that tracks production model performance, detects covariate data drift using **Evidently**, triggers degradation alerts, and provides an interactive **Streamlit** dashboard.
 
 ## Features
@@ -32,3 +33,10 @@ model_monitoring_drift_detection/
 ├── main.py                     # CLI end-to-end monitoring pipeline
 ├── requirements.txt            # Project dependencies
 └── README.md
+
+<img width="1917" height="881" alt="image" src="https://github.com/user-attachments/assets/448955f0-a464-4c1e-bd17-f1e1bb56da18" />
+
+<img width="1912" height="870" alt="image" src="https://github.com/user-attachments/assets/e7f835a5-6bc0-4467-a74b-77902dc42074" />
+
+<img width="1912" height="857" alt="image" src="https://github.com/user-attachments/assets/5e1fee27-ac80-416f-bcbc-8158c182302b" />
+
