@@ -34,16 +34,6 @@ model_monitoring_drift_detection/
 ├── requirements.txt            # Project dependencies
 └── README.md
 
-## Dashboard Screenshots
-
-### 1. Performance Metrics & Drift Alert Status
-![Dashboard Overview](assets/img1.jpg)
-
-### 2. Confusion Matrix & Production Predictions
-![Confusion Matrix and Predictions](assets/img2.jpg)
-
-### 3. Evidently Data Drift Report
-![Evidently Drift Report](assets/img3.jpg)
 
 
 
