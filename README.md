@@ -37,15 +37,15 @@ model_monitoring_drift_detection/
 ## Dashboard Screenshots
 
 ### 1. Performance Metrics & Drift Alert Status
-![Dashboard Overview](assets/img1.png)
+![Dashboard Overview](assets/img1.jpg)
 
 ### 2. Confusion Matrix & Production Predictions
-![Confusion Matrix and Predictions](assets/img2.png)
+![Confusion Matrix and Predictions](assets/img2.jpg)
 
 ### 3. Evidently Data Drift Report
-![Evidently Drift Report](assets/img3.png)
+![Evidently Drift Report](assets/img3.jpg)
 =======
 
 
 
->>>>>>> be2e1b75e9fb7623bc59492df0db845759942385
+
