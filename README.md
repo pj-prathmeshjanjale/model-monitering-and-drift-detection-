@@ -31,3 +31,13 @@ model_monitoring_drift_detection/
 ├── main.py                     # CLI end-to-end monitoring pipeline
 ├── requirements.txt            # Project dependencies
 └── README.md
+## Dashboard Screenshots
+
+### 1. Performance Metrics & Drift Alert Status
+![Dashboard Overview](assets/img1.png)
+
+### 2. Confusion Matrix & Production Predictions
+![Confusion Matrix and Predictions](assets/img2.png)
+
+### 3. Evidently Data Drift Report
+![Evidently Drift Report](assets/img3.png)
