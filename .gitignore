@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# MLflow local runs (optional, keep if you want to ignore local logs)
+mlruns/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
